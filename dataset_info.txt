@@ -1,0 +1,16 @@
+Dataset Name: Human Activity Recognition Using Smartphones Dataset
+
+Dataset Description:
+Sensor signals were captured from accelerometer and gyroscope embedded in smartphones worn by 30 participants performing six different activities.
+
+Activities Included:
+1. Walking
+2. Walking Upstairs
+3. Walking Downstairs
+4. Sitting
+5. Standing
+6. Laying
+
+Dataset Source:
+UCI Machine Learning Repository
+https://archive.ics.uci.edu/
